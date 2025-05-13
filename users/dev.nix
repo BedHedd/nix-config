@@ -30,7 +30,7 @@ in
 
       imports = [
         ../modules/home.nix
-        ../modules/kde-home.nix
+        (import ../modules/kde-home.nix { inherit pkgs plasma-manager lib; })
       ];
 
       programs.fish.enable = true;
